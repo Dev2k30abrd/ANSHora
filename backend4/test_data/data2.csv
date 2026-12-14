@@ -1,5 +1,5 @@
 Order_ID,Order_Date,Region,Product,Category,Sales,Profit,Quantity,Customer_Segment
-1001,2026-01-05,North,Laptop,Electronics,85000,12000,2,Corporate
+1001,2026-01-05,North,Laptop,Electronics,85000,12000,3,Corporate
 1002,2026-01-07,South,Phone,Electronics,45000,7000,3,Consumer
 1003,2026-01-10,West,Chair,Furniture,12000,2500,5,Corporate
 1004,2026-01-12,East,Desk,Furniture,18000,3500,2,Consumer
